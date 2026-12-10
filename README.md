@@ -48,7 +48,7 @@ El análisis usa una sola fuente. El archivo `tam_loc.csv` es un catálogo de ta
 - Ningún municipio aparece en ambos top 10 (por porcentaje y por número). La correlación de Spearman entre ambos criterios es 0.024.
 
 ## Cómo reproducir
-1. Abrir `notebooks/01_recoleccion_y_descripcion.ipynb` en Google Colab.
+1. Abrir `notebooks/01_recoleccion_y_descripcion.ipynb` en Google Colab o Jupyter.
 2. Ejecutar las celdas en orden. Los datos se cargan desde `data/raw/` de este repositorio.
 
 ## Limitaciones
