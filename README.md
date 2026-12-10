@@ -4,8 +4,6 @@ Análisis del acceso a internet en las viviendas de Yucatán con datos del Censo
 
 ## Integrantes
 - Valeria Loeza Moo: (rol y parte que explica en la presentación)
-- (agregar integrantes, rol y parte que explica)
-
 ## Fuente
 - Institución: INEGI
 - Producto: Principales resultados por localidad (ITER), Censo de Población y Vivienda 2020, Yucatán (entidad 31)
@@ -13,7 +11,7 @@ Análisis del acceso a internet en las viviendas de Yucatán con datos del Censo
 - Referencia: https://www.inegi.org.mx/programas/ccpv/2020/
 - Versión: archivo identificado como "Datos oportunos". Última modificación registrada en los metadatos: 19 de mayo de 2022.
 - Fecha de referencia del censo: 15 de marzo de 2020
-- Fecha de descarga: (09 de diciembre de 2026)
+- Fecha de descarga: 09 de diciembre de 2026
 - Cobertura: Yucatán, 106 municipios, 2,691 registros y 286 variables.
 
 ## Compatibilidad de fuentes
