@@ -1,10 +1,10 @@
-# Brecha digital en Yucatán
+# Brecha digital en Yucatán ⋆❅ . * 𖢔˚｡⋆𐂂꙳⋆✴︎
 
 Análisis del acceso a internet en las viviendas de Yucatán con datos del Censo de Población y Vivienda 2020 (ITER, entidad 31). El proyecto responde a la pregunta del Caso 6 de la Unidad II: qué municipios tienen menor acceso a internet y dónde se concentra el mayor número de hogares sin conexión, y cómo cambia la priorización según el criterio utilizado.
 
 ## Integrantes
-- Valeria Loeza Moo: (rol y parte que explica en la presentación)
-## Fuente
+- Valeria Loeza Moo 
+## Fuente ⋆❅*𖢔𐂂꙳✮
 - Institución: INEGI
 - Producto: Principales resultados por localidad (ITER), Censo de Población y Vivienda 2020, Yucatán (entidad 31)
 - Identificador de metadatos: MEX-INEGI.ESD2.01-CPV-2020
@@ -25,7 +25,7 @@ El análisis usa una sola fuente. El archivo `tam_loc.csv` es un catálogo de ta
 - `notebooks/01_recoleccion_y_descripcion.ipynb`: código, validaciones, gráficas y respuestas.
 - `docs/indicadores.md`: definición, fórmula, denominador y unidad de cada indicador.
 
-## Variables principales
+## Variables principales ⋆｡˚❆˚ ｡⋆
 - `VIVPARH_CV`: viviendas particulares habitadas con características. Es el denominador de los indicadores.
 - `VPH_INTER`: viviendas que disponen de internet. Contiene el valor `*` cuando el dato está suprimido.
 - `VIVPAR_HAB`: viviendas particulares habitadas. Se revisó, pero no se usa como denominador porque tiene 10 registros donde internet supera el total.
@@ -33,7 +33,7 @@ El análisis usa una sola fuente. El archivo `tam_loc.csv` es un catálogo de ta
 - `LOC = 9998` y `9999`: agregados de localidades de una y dos viviendas, dentro de cada municipio.
 - `TAMLOC`: tamaño de la localidad, según el catálogo `tam_loc.csv`.
 
-## Validaciones principales
+## Validaciones principales ⋆｡˚❆˚ ｡⋆
 - Sin duplicados por entidad, municipio y localidad.
 - Los 106 municipios suman exactamente el total estatal: 656,907 viviendas con características y 339,142 con internet.
 - 1,649 registros tienen valor suprimido en internet: 1,604 localidades y 45 agregados. No se imputan.
@@ -45,7 +45,7 @@ El análisis usa una sola fuente. El archivo `tam_loc.csv` es un catálogo de ta
 - Mérida concentra 86,349 viviendas sin internet, el 27.2% del total estatal.
 - Ningún municipio aparece en ambos top 10 (por porcentaje y por número). La correlación de Spearman entre ambos criterios es 0.024.
 
-## Cómo reproducir
+## Cómo reproducir ⋆｡˚❆˚ ｡⋆
 1. Abrir `notebooks/01_recoleccion_y_descripcion.ipynb` en Google Colab o Jupyter.
 2. Ejecutar las celdas en orden. Los datos se cargan desde `data/raw/` de este repositorio.
 
@@ -53,3 +53,28 @@ El análisis usa una sola fuente. El archivo `tam_loc.csv` es un catálogo de ta
 - Los datos son de marzo de 2020, antes de la pandemia, y no reflejan la situación actual.
 - Las localidades pequeñas tienen valores suprimidos, por lo que el análisis de internet se hace a nivel municipal.
 - Algunos municipios tienen pocas viviendas, lo que hace más volátil su porcentaje.
+
+
+
+
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡤⠤⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣴⠞⠋⠁⠀⠀⠀⢻⣧⠀⠀⠀⢀⣠⣤⡀⠀⠀⠀⠀⠀⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⣠⣾⠏⠀⠀⠀⠀⠀⠀⠀⢸⣺⠀⢠⡾⠋⠀⢹⣿⠀⠀⠀⢀⡴⠞⢻⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣴⡟⠁⠀⠀⠀⠀⠀⠀⠀⠀⣾⡟⣰⠏⠀⠀⠀⣾⡿⠀⢀⡴⠋⠀⢀⣾⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣼⡟⠀⠀⠀⠀⠒⠒⣦⠀⠀⢰⣿⣱⠋⠀⠀⠀⢀⣿⠃⣠⠟⠁⠀⠀⣾⡟⠀⠀⠀⠀⠀⢠⣶⡄⠀⠀⢀⣶⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣿⡇⠀⠀⠀⠀⠀⠀⣾⠁⢀⣿⡿⠁⠀⠀⠀⠀⣼⡟⣼⠋⠀⠀⠀⣼⡿⠀⢀⣴⡾⢳⡆⣼⣯⣤⣤⠀⣸⣿⣥⣤⠀⢀⣶⡶⠂⢠⣶⠖⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠹⣧⡀⠀⠀⠀⢀⡼⠋⠀⣼⡽⠁⠀⠀⠀⠀⢰⢿⡾⠁⠀⠀⠀⣸⣿⠁⢠⣿⢋⣠⠟⣰⠃⢠⣿⠃⢠⠏⢀⣾⠏⢀⣾⡟⠀⢠⣿⠏⠀⢠⡀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠈⠛⠶⠶⠖⠋⠀⠀⣼⣿⠁⠀⠀⠀⠀⢠⢯⡞⠁⠀⠀⠀⢠⣟⡇⠀⣿⡏⠉⠀⣰⠏⢠⣿⠇⢠⠏⢀⣿⡏⢀⣾⡟⠀⣰⣿⡟⠀⢀⡞⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⠃⠀⠀⠀⠀⢠⣿⡟⠀⠀⠀⠀⠀⠸⣿⠀⠀⠻⢧⡤⠞⠋⠀⠘⢿⠴⠋⠀⠘⢿⡴⠋⠻⠧⠞⢡⣿⣁⡴⠋⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠛⠃⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀⠀⠀⠀⠀⠙⢷⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣤⠶⢶⣿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡞⠋⠀⢀⣴⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⢸⡇⠀⠀⣠⣤⣶⠶⠶⠶⠶⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣀⣠⣴⠿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⢸⣇⣴⣿⠟⠉⠀⠀⠀⠀⠀⠀⠙⣿⡄⠀⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⣨⣿⡟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⡇⠀⣼⡿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⢟⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⣰⣿⠟⣧⡀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡿⢁⣾⡟⠁⠀⠀⢠⣤⠀⠀⠀⢀⣴⣤⠀⠀⠀⠀⠀⠀⢀⣾⠏⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢀⣿⡟⠀⠈⠛⠶⣤⣤⣀⣀⣤⡴⠞⠋⢀⣼⡟⠀⢀⣀⠀⣼⢿⣀⣀⠀⣬⣛⠁⠀⣴⡟⠛⠀⢒⣾⢟⡾⠓⢂⣄⠀⣀⣀⠀⠀⣀⡄⠀⠀⣠⣤⡤⣤⡀⠀⣠⡞⠛⠀⠀
+⢸⣿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⣟⡴⣾⣿⠃⢰⠏⢉⣿⠏⢠⣿⠏⠀⣸⢻⣇⠀⠀⣼⣿⠞⠀⣰⣿⣣⢾⣿⢟⡴⣾⡿⠁⣠⣾⠟⠁⣴⣾⠃⣰⢿⣧⠀⠀⠀
+⢸⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⡿⠋⣰⣿⠃⢠⠏⢠⣾⠏⢀⣾⡏⢀⣴⡃⢸⣿⡄⣰⣿⠁⠀⣰⣿⠟⢁⣿⡿⠋⣼⡿⠁⣰⣿⠋⠀⣼⣿⠃⣰⡏⠀⣿⡆⢠⠇
+⠈⢿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⡿⠁⠀⣿⣇⣴⠏⠀⢸⣿⣠⠾⣿⣀⣼⣟⢧⣼⣟⡴⢻⣿⣀⣴⣿⠃⠀⣾⡟⠀⠸⣿⣃⡴⢻⣇⣠⠞⣿⣇⡼⣿⢧⣰⣟⣵⠏⠀
+⠀⠀⠛⢷⣤⣄⣀⣀⣠⣤⡴⠞⠉⠉⠀⠀⠀⠈⠉⠁⠀⠀⠀⠉⠁⠀⠈⠉⠀⠈⠉⠉⠉⠀⠀⠈⠉⠉⠁⠀⠀⠈⠁⠀⠀⠈⠉⠀⠀⠉⠁⠀⠈⠉⠀⠈⠉⠉⠉⠀⠀⠀
+⠀⠀⠀⠀⠀⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
